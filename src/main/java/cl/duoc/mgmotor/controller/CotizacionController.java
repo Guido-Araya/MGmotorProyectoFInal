@@ -14,7 +14,6 @@ import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
-/** Cotización en línea con desglose de cuotas, con y sin pie inicial. */
 public class CotizacionController {
 
     private static final int[] PLAZOS_MESES = {12, 24, 36, 48, 60};
