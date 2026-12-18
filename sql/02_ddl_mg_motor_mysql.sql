@@ -1,8 +1,3 @@
--- ============================================================
--- MG Motor - Paso 2: DDL del modelo físico relacional (3FN)
--- ============================================================
-USE mg_motor_db;
-
 CREATE TABLE TIPO_VEHICULO (
     id_tipo INT AUTO_INCREMENT PRIMARY KEY,
     nombre_tipo VARCHAR(30) NOT NULL UNIQUE
